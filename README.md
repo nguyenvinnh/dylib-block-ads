@@ -7,7 +7,6 @@ Thư viện động (**dylib**) hỗ trợ chặn quảng cáo in-app trên các
 ---
 
 ## Mục đích dự án
-
 - Chia sẻ kiến thức và nguyên lý về cách quảng cáo được tải, gọi hoặc hiển thị bên trong ứng dụng.
 - Cung cấp ví dụ thực tế để nghiên cứu, kiểm thử và áp dụng kỹ thuật chặn quảng cáo lên các ứng dụng mục tiêu.
 - Giúp lập trình viên hiểu rõ luồng hoạt động của `dylib` khi nạp vào tiến trình ứng dụng.
@@ -15,7 +14,6 @@ Thư viện động (**dylib**) hỗ trợ chặn quảng cáo in-app trên các
 
 
 ## Ứng dụng đã thử nghiệm
-
 | Ứng dụng | Trạng thái | Kết quả ghi nhận | Ghi chú |
 | :--- | :--- | :--- | :--- |
 | **Chess.com** | Đã thử nghiệm | Chặn 100% | Không hiển thị quảng cáo trong phiên test |
@@ -24,8 +22,6 @@ Thư viện động (**dylib**) hỗ trợ chặn quảng cáo in-app trên các
 > Lưu ý: Hiệu quả thực tế có thể phụ thuộc vào phiên bản ứng dụng, cách tích hợp SDK quảng cáo và cơ chế bảo vệ/ký số của nền tảng.
 
 ## Miễn trừ trách nhiệm
-Dự án dylib-block-ads được tạo ra với mục đích nghiên cứu, học tập và chia sẻ kỹ thuật.
-
 - Tác giả không chịu trách nhiệm đối với bất kỳ thiệt hại trực tiếp, gián tiếp, mất dữ liệu, lỗi ứng dụng, khóa tài khoản hoặc hậu quả pháp lý nào phát sinh từ việc sử dụng hoặc sửa đổi mã nguồn này.
 - Người sử dụng tự chịu hoàn toàn trách nhiệm đảm bảo việc thử nghiệm và áp dụng tuân thủ pháp luật hiện hành, điều khoản dịch vụ của bên thứ ba và quyền sở hữu trí tuệ liên quan.
 - Không sử dụng dự án cho các hành vi vi phạm pháp luật hoặc gây hại cho hệ thống của người khác.
