@@ -3,9 +3,6 @@
 Thư viện động (**dylib**) hỗ trợ chặn quảng cáo in-app trên các ứng dụng, được xây dựng nhằm chia sẻ cách thức hoạt động, kỹ thuật can thiệp và hướng dẫn áp dụng cho các ứng dụng cần thiết.
 
 Đã thử nghiệm thực tế trên một số ứng dụng như **Chess.com** và **Chicken Invaders 4** với tỷ lệ chặn quảng cáo ghi nhận đạt **100%** trong môi trường thử nghiệm.
-
----
-
 ## Mục đích dự án
 - Chia sẻ kiến thức và nguyên lý về cách quảng cáo được tải, gọi hoặc hiển thị bên trong ứng dụng.
 - Cung cấp ví dụ thực tế để nghiên cứu, kiểm thử và áp dụng kỹ thuật chặn quảng cáo lên các ứng dụng mục tiêu.
