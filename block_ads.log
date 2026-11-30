@@ -1,0 +1,42 @@
+
+========== [SESSION START: 2026-11-24 12:07:21.341] Process: Chess (PID: 3533) ==========
+[2026-11-24 12:07:21.347] [T:138516] [Init] Dylib loaded into process: Chess (BundleID: com.chess.iphone)
+[2026-11-24 12:07:21.351] [T:138516] [Init] Log file saved at Documents: /var/mobile/Containers/Data/Application/B4CDC6E8-84CC-4743-8D46-5CC3E4F4499C/Documents/block_ads.log
+[2026-11-24 12:07:21.357] [T:138516] [Init] Active: ChessHooks (com.chess.iphone)
+[2026-11-24 12:07:21.360] [T:138516] [Init] Active: GoogleMobileAdsHooks
+[2026-11-24 12:07:21.363] [T:138516] [Init] Active: AmazonAPSHooks
+[2026-11-24 12:07:21.383] [T:138516] [Init] Active: UniversalNetworkHooks (Network/DNS level)
+[2026-11-24 12:07:22.511] [T:138522] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:23.059] [T:138536] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:23.064] [T:138536] [Chess][CHCurrentUser] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:23.227] [T:138522] [Chess][CHMembershipDetails] setIsPremium:0 -> Forced YES
+[2026-11-24 12:07:23.230] [T:138522] [Chess][CHMembershipDetails] isPremium called -> Return YES
+[2026-11-24 12:07:24.015] [T:138521] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:24.020] [T:138521] [Chess][CHCurrentUser] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:24.033] [T:138516] [Chess][CHPlayerInfo] setShowAds:1 -> Forced NO
+[2026-11-24 12:07:24.036] [T:138516] [Chess][CHPlayerInfo] setShowInterstitialAds:0 -> Forced NO
+[2026-11-24 12:07:24.039] [T:138516] [Chess][CHPlayerInfo] showAds called -> Return NO
+[2026-11-24 12:07:24.043] [T:138516] [Chess][CHCurrentUser] setShowAds:0 -> Forced NO
+[2026-11-24 12:07:24.048] [T:138516] [Chess][CHPlayerInfo] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:24.052] [T:138516] [Chess][CHCurrentUser] setShowInterstitialAds:0 -> Forced NO
+[2026-11-24 12:07:24.059] [T:138516] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:24.063] [T:138516] [Chess][CHCurrentUser] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:24.427] [T:138535] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:24.437] [T:138535] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:40.699] [T:138664] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:40.703] [T:138664] [Chess][CHCurrentUser] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:41.170] [T:138617] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:41.172] [T:138617] [Chess][CHCurrentUser] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:51.605] [T:138669] [Chess][CHPlayer] setShowAds:1 -> Forced NO
+[2026-11-24 12:07:51.615] [T:138669] [Chess][CHPlayer] setShowInterstitialAds:0 -> Forced NO
+[2026-11-24 12:07:51.642] [T:138715] [Chess][CHPlayer] showAds called -> Return NO
+[2026-11-24 12:07:51.646] [T:138715] [Chess][CHCurrentUser] setShowAds:0 -> Forced NO
+[2026-11-24 12:07:51.650] [T:138715] [Chess][CHPlayer] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:51.653] [T:138715] [Chess][CHCurrentUser] setShowInterstitialAds:0 -> Forced NO
+[2026-11-24 12:07:51.655] [T:138715] [Chess][CHCurrentUser] showAds called -> Return NO
+[2026-11-24 12:07:51.661] [T:138715] [Chess][CHCurrentUser] showInterstitialAds called -> Return NO
+[2026-11-24 12:07:51.713] [T:138669] [NetworkFilter] BLOCKED Ad URL: https://c.amazon-adsystem.com/aps_mobile_client_config.json
+[2026-11-24 12:07:51.720] [T:138669] [NetworkFilter] BLOCKED Ad URL: https://c.amazon-adsystem.com/aps_mobile_client_config.json
+[2026-11-24 12:10:11.759] [T:138618] [Chess] Tude.BannerAdView initWithFrame called -> Suppressing
+[2026-11-24 12:10:11.762] [T:138618] [Chess] Tude.BannerAdView didMoveToSuperview -> Removing from superview
+[2026-11-24 12:10:11.767] [T:138618] [Chess] Tude.BannerAdView didMoveToSuperview -> Removing from superview
